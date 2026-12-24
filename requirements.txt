@@ -1,0 +1,5 @@
+numpy==2.5.4
+pycaw==20260927
+PySide6-Essentials==6.12.1
+# Exact on purpose: audio.py uses parts of it that are not public.
+SoundCard==0.4.6
